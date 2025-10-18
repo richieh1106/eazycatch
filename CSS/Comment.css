@@ -1,0 +1,380 @@
+body {
+    margin: 0;
+    font-family: 'Livvic', sans-serif;
+    background-color: #f0f0f0;
+    background: url('../Asset/BackgroundForum.jpg');
+    background-position: center bottom;
+    background-size: cover;
+}
+
+
+
+
+header {
+    position: relative;
+    padding: 10px 20px;
+    background-color: #fefefe;
+    text-align: center;
+    height: 80px;
+}
+
+header .logo a{
+    position: absolute;
+    left: 20px;
+    top: 45%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    
+}
+
+header .logo a h1{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+header .logo img {
+    width: 80px;
+    margin-right: 15px;
+}
+
+header nav {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+  
+    margin: 25px;
+}
+
+header nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+header .login-button img,
+header .login-button a {
+    width: 50px;
+    height: 50px;
+    float: right;
+    margin-right: 5px;
+    margin-top: 6px;
+}
+
+.main img {
+    display: block;
+    margin: 0 auto;
+    font-size: 20%;
+}
+
+.text{
+    color: #fefefe;
+}
+.post {
+    margin: 20px auto; 
+    padding: 20px;
+    max-width: 800px; 
+    background-color: #5195e870;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.post img {
+    
+    max-width: 100%; 
+    display: block;
+    margin: 0 auto;
+}
+
+.post h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.Reply {
+    margin: 20px auto; 
+    padding: 20px;
+    max-width: 800px; 
+    background-color: #5195e870;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.Reply label{
+    font-size: 1.1em; 
+    font-weight: bold; 
+    display: block; 
+    margin-bottom: 5px;
+}
+
+.Reply input{
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+.Reply button {
+    background-color: #3FB4F5;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    width: 20%;
+    transition: background-color 0.3s;
+    align-self: center;
+}
+
+#commentar-list {
+    margin: 20px auto; 
+    padding: 20px;
+    max-width: 800px; 
+    background-color: #5195e870;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#commentar-list h3 {
+    margin-top: 0;
+    font-weight: bold;
+    color: #000000;
+}
+
+#commentar-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#commentar-list li {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+#commentar-list li:last-child {
+    border-bottom: none;
+}
+
+.profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+#commentar-list strong {
+    font-weight: bold;
+    color: #000000;
+}
+
+#commentar-list p {
+    margin-bottom: 10px;
+}
+
+form {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #00000091;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    background-color: #337ab7;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #23527c;
+}
+
+footer{
+    position:static;
+}
+
+
+
+#wavelightimg{
+    z-index: -3;
+}
+
+#wavedarkimg{
+    z-index:-2;
+}
+#wavelight{
+    position: relative;
+    width: 100%;
+    display: flex;
+}
+
+
+#wavelight .waveimg{
+    width: 100%;
+    height: 400px;
+}
+
+
+
+#wavedark{
+    position: absolute;
+    top: 60px;
+    display: flex;
+    width: 100%;
+
+    justify-content: center;
+}   
+
+
+
+.top{
+    position: absolute;
+    border-bottom: 1px solid white;
+    width: 50%;
+    height: 70%;
+    z-index: 1;
+    top: 0;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.bottom{
+    position: absolute;
+    
+    width: 50%;
+    height: 30%;
+    z-index: 1;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+  
+}
+
+
+.top ul{
+    display: flex;
+    list-style: none;
+    margin: 25px 0 25px 0;
+}
+
+.top li{
+    margin-right: 50px;
+  
+    height: fit-content;
+}
+
+.top a{
+    font-weight: 600;
+    text-decoration: none;
+    color: #D9D9D9;
+    font-size: 20px;
+    
+}
+
+.top a:hover{
+    text-decoration: underline;
+}
+
+.social{
+   
+    display: flex;
+    height: 50px;
+    width: 50%;
+   justify-content: center;
+}
+
+
+.circle{
+   display: flex;
+    background-color: #D9D9D9;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    margin-right: 15px;
+   
+}
+
+.circle:hover{
+    cursor: pointer;
+}
+
+.circle  img{
+   height: 58%;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+.bottom .logo{
+    margin-top: 20px;
+    
+    display: flex;
+    align-items: center;
+    height: 50%;
+}
+
+.bottom .logo img{
+    height: 40px;
+}
+
+.bottom .logo h1{
+    margin-left: 5px;
+    font-size: 13px;
+    color: #D9D9D9;
+    
+}
+
+.bottom h3{
+    font-weight: 100;
+    color : white ;
+    font-size: 12px;
+}

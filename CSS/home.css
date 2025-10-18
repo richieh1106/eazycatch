@@ -1,0 +1,584 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Livvic', sans-serif;
+    background-color: #fefefe;
+}
+
+/* body::before{
+    content: "";
+    z-index: 9;
+    background-color: black;
+    width: 100%;
+    width: 100%;
+    position: fixed;
+    opacity: 0.2;
+    top: 0;
+    bottom: 0;
+} */
+
+header {
+    position: relative;
+    padding: 10px 20px;
+    background-color: #fefefe;
+    text-align: center;
+    height: 80px;
+}
+
+
+header .logo a{
+    position: absolute;
+    left: 20px;
+    top: 45%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    
+}
+
+header .logo a h1{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+header .logo img {
+    width: 80px;
+    margin-right: 15px;
+}
+
+header nav {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+
+header nav ul li  {
+    margin: 25px;
+}
+
+header nav ul li a, .hambar li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+
+
+header .login-button img,
+header .login-button a {
+    width: 50px;
+    height: 50px;
+    float: right;
+    margin-right: 5px;
+    margin-top: 6px;
+}
+
+
+header #hamlogo{
+    float: right;
+    margin-right: 5px;
+    margin-top: 20px;
+    font-size: 35px;
+    color: black;
+    cursor: pointer;
+    font-weight: 600;
+    display: none;
+}
+
+.hambar{
+    z-index: 10;
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 10;
+    flex-direction: column;
+    background-color: #fefefe;
+    width: 340px;
+    height: 750px;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    align-items: start;
+    border-radius: 10px;
+}
+
+#close-icon{
+    align-self: flex-end;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+.hambar li {
+    margin: 20px;
+}
+
+
+#line-hambar{
+    border: 1px solid black;
+    position: absolute;
+    left: 20px;
+    width: 60px;
+    bottom: 90px;
+    opacity: 0.4;
+}
+.login-hambar{
+    align-self: flex-start;
+    left: 20px;
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    cursor: pointer;
+}
+
+
+
+.login-hambar a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+.login-hambar #logo-exit{
+    font-size: 23px;
+   
+}
+
+.login-hambar #text{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+#hero{
+    height: 800px;
+    background-image: url('../Asset/herobg.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero h1{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+#hero h2{
+    font-weight: 100;
+    font-size: 30px;
+    width: 700px;
+    text-align: center;
+    color: white;
+    opacity: 0.5;
+}
+
+#hero button{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    width: 300px;
+    height: 70px;
+    border-radius: 15px;
+    background-color: #3FB4F5;
+    border: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#hero a{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   color: white;
+    font-size: 1.3em;
+   font-weight: bolder;
+   text-decoration: none;
+
+}
+
+
+
+
+#hero button:hover{
+    background-color: #2f89b0;
+}
+
+section{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10%;
+    flex-direction: column;
+    row-gap: 10em;
+   
+}
+
+
+
+/* @media (prefers-reduced-motion) {
+    .container{
+        transition: none;
+    }
+} */
+
+.container{
+    /* min-height: 100vh; */
+   
+    transform: translateX(-100%);
+    opacity: 0;
+    filter: blur(5px);
+    transition: all 1.2s;
+    height: 450px;
+    width: 1400px;
+    display: flex;
+    position: relative;
+    border-radius: 20px;
+    /* opacity: 0.94; */
+  
+}
+
+
+.show{
+    opacity: 1;
+    transform: translateX(0);
+    filter: blur(0);
+}
+
+
+
+#reverse{
+   
+    flex-direction: row-reverse;
+    background: linear-gradient(to right, rgb(0, 116, 198) 0%, rgb(44, 44, 44) 100%);
+}
+#noreverse{
+    flex-direction: row;
+    background: linear-gradient(to left, rgb(79, 125, 111) 0%, rgb(44, 44, 44) 100%);
+    margin-top: 20vh;
+}
+ 
+
+.half1 p{
+    width: 70%;
+    font-size: 1.5em;
+    color: white;
+    margin-left: 100px;
+}
+
+
+
+.half1{
+    width: 55%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.half1 h1{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+}
+
+.half2{
+    width: 45%;
+}
+
+
+#hcontain1{
+    background-image: url('../Asset/fishcontain.png');
+    background-size:cover;
+    background-position:right;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+#hcontain2{
+    background-image: url('../Asset/fishman.png');
+    background-size:cover;
+    background-position:top;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+footer{
+    position:static;
+}
+
+
+#marlin{
+    z-index: -2;
+    left:50px;
+    position: absolute;
+    top: 60em;
+    height: 124em;
+    opacity: 0.9;
+}
+
+
+
+#wavelightimg{
+    z-index: -3;
+}
+
+#wavedarkimg{
+    z-index:-2;
+}
+#wavelight{
+    position: relative;
+    width: 100%;
+    display: flex;
+}
+
+
+#wavelight .waveimg{
+    width: 100%;
+    height: 400px;
+}
+
+
+
+#wavedark{
+    position: absolute;
+    top: 60px;
+    display: flex;
+    width: 100%;
+
+    justify-content: center;
+}   
+
+
+
+.top{
+    position: absolute;
+    border-bottom: 1px solid white;
+    height: 70%;
+    min-width: 800px;
+    z-index: 1;
+    top: 0;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.bottom{
+    position: absolute;
+    width: 50%;
+    height: 30%;
+    z-index: 1;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+.top ul{
+    display: flex;
+    list-style: none;
+    margin: 25px 0 25px 0;
+}
+
+.top li{
+    margin-right: 50px;
+  
+    height: fit-content;
+}
+
+.top a{
+    font-weight: 600;
+    text-decoration: none;
+    color: #D9D9D9;
+    font-size: 20px;
+    
+}
+
+.top a:hover{
+    text-decoration: underline;
+}
+
+.social{
+   
+    display: flex;
+    height: 50px;
+    width: 50%;
+   justify-content: center;
+}
+
+
+.circle{
+   display: flex;
+    background-color: #D9D9D9;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    margin-right: 15px;
+   
+}
+
+.circle:hover{
+    cursor: pointer;
+}
+
+.circle  img{
+   height: 58%;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.bottom .logo{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    height: 50%;
+}
+
+.bottom .logo img{
+    height: 40px;
+}
+
+.bottom .logo h1{
+    margin-left: 5px;
+    font-size: 13px;
+    color: #D9D9D9;
+    
+}
+
+.bottom h3{
+    font-weight: 100;
+    color : white ;
+    font-size: 12px;
+}
+
+
+/* @media (max-width: 1660px){
+
+    .container{
+        width: 1200px;
+        height: 600px;
+    }
+
+
+    .half1 p{
+        font-size: 1.6em;
+    }
+
+    #marlin{
+        top: 81em;
+        height: 100em;
+   } 
+
+}
+
+@media (max-width: 1111px){
+    .container{
+        width: 800px;
+        height: 500px;
+    }
+
+    .half1 p{
+        font-size: 1.2em;
+        margin-left: 60px;
+    }
+
+    .half1 h1{
+        font-size: 30px;
+       margin-left: 60px;
+    }
+
+
+    #marlin{
+        top: 78em;
+        height: 90em;
+   } 
+}
+
+
+
+
+@media (max-width: 1030px){
+    header nav ul, header .login-button { 
+        display: none;
+    }
+
+    header #hamlogo{
+        display: block;
+    }
+}
+
+
+@media (max-width: 780px){
+
+
+   
+
+    .container{
+        width: 580px;
+        height: 350px;
+    }
+
+    .half1 p{
+        font-size: 0.9em;
+        margin-left: 60px;
+    }
+
+    .half1 h1{
+        font-size: 25px;
+       margin-left: 60px;
+    }
+
+    #marlin{
+        top: 70em;
+        height: 70em;
+   } 
+}
+
+
+@media (max-width: 560px){
+
+} */
+
+

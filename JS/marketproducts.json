@@ -1,0 +1,45 @@
+[
+    {
+        "id": 1,
+        "name": "Fishing Rod (Luck of the Sea IV)",
+        "price": 150,
+        "image": "../Asset/product1.png"
+    },
+
+    {
+        "id": 2,
+        "name": "Fresh Cod",
+        "price": 20,
+        "image": "../Asset/product2.png"
+    },
+
+    {
+        "id": 3,
+        "name": "Sitting Ducks's Fishing Pole",
+        "price": 120,
+        "image": "../Asset/product3.png"
+    },
+
+    {
+        "id": 4,
+        "name": "Fishing Hook",
+        "price": 30,
+        "image": "../Asset/product4.png"
+    },
+
+    {
+        "id": 5,
+        "name": "Clown Fish",
+        "price": 35,
+        "image": "../Asset/product5.png"
+    },
+
+    {
+        "id": 6,
+        "name": "Brown Fish",
+        "price": 30,
+        "image": "../Asset/product6.png"
+    }
+
+
+]

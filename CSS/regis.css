@@ -1,0 +1,157 @@
+
+
+
+body {
+    margin: 0;
+    font-family: 'Livvic', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-image: linear-gradient(106deg, #3fb4f5 46%, #346ac1 97%); */
+    background: linear-gradient(120deg, #3fb4f5 , #346ac1, #3fb4f5, #346ac1);
+    min-height: 100vh;
+    background-size: 700% 700%;
+    animation: color 8s linear infinite;
+}
+
+@keyframes color {
+    0% {
+        background-position: 0 50%; 
+    }
+    100% {
+        background-position: 100% 50%; 
+    }
+  
+}
+
+
+
+.logo{
+ 
+    display: flex;
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.logo img{
+    height: 50px;
+}
+
+.logo h1{
+    margin-left: 5px;
+    font-size: 20px;
+    color: white;
+    
+}
+.form-register-us {
+    position: relative;
+    background: rgba(0,0,0,0.5);
+
+    padding: 30px;
+    border-radius: 10px;
+    width: 450px;
+    /* max-width: 600px; */
+    /* height: 100%; */
+    /* max-height: 900px; */
+    z-index: 1;
+}
+
+
+
+#registration-form{
+
+    padding: 20px;
+}
+.labels {
+    /* margin-left: 5px; */
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.labels label {
+    display: block;
+    /* margin-bottom: 5px; */
+}
+
+
+.labels input{
+    width: 100%;
+    padding: 9px;
+   
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.checkbox-container input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+.checkbox-container label {
+    margin: 0;
+    color: white;
+}
+
+.checkbox-container a{
+    color: white;
+
+}
+
+.submit-button {
+    background-color: #3FB4F5;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    transition: background-color 0.3s;
+    align-self: center;
+}
+
+.submit-button:hover {
+    background-color: #2781ef;
+}
+
+.error-message {
+    color: red;
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+
+
+#error-agreement {
+    display: block;
+    margin-top: 2px;
+    font-size: 16px;
+}
+
+h3,a{
+    font-weight: 100;
+    color: white;
+    font-size: 15px;
+}
+
+a{
+    font-weight: 600;
+    text-decoration: none;
+    font-style: italic;
+  
+}

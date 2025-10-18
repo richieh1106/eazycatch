@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/regis.css">
+    <link href="https://fonts.googleapis.com/css2?family=Livvic:wght@400;700&display=swap" rel="stylesheet">
+    <title>Eazy Catch</title>
+</head>
+<body>
+   
+
+    <!-- <div class="background-overlay"></div> -->
+    <section class="form-register-us">
+        <div class="logo">
+                <img src="../Asset/logo.png" alt="Eazy Catch Logo">
+                <h1>Eazy Catch</h1>
+        </div>
+        <form id="registration-form" method="GET">
+               <div class="labels">
+                <label for="name-data">Username </label>
+                <input type="text" id="name-data" required>
+                <p id="error-name" class="error-message"></p>
+
+                <label for="email-data">E-mail </label>
+                <input type="email" id="email-data" required>
+                <p id="error-email" class="error-message"></p>
+
+
+                <label for="address-data">Password </label>
+                <input type="text" id="pass-data" required>
+                <p id="error-address" class="error-message"></p>
+                
+                <label for="address-data">Confirm-Password </label>
+                <input type="text" id="pass-data" required>
+                <p id="error-address" class="error-message"></p>
+                
+               
+
+            </div>
+            <button type="button" onclick="location.href='home.html'" class="submit-button">Register</button>
+            <h3>Have an account? <a href="">Login here.</a></h3>
+        </form>
+    </section>
+    <script src="../Javascript/java.js"></script>
+</body>
+</html>
